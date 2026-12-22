@@ -17,8 +17,8 @@ class AreaCal {
 public class AreaDemo {
     public static void main(String[] args) {
         AreaCal a = new AreaCal();
-        System.out.println("area of square: " + a.area(5));
-        System.out.println("area of rectangle: " + a.area(4, 6));
-        System.out.println("area of circle: " + a.area(2.5));
+        System.out.println("area of square:" + a.area(5));
+        System.out.println("area of rectangle:" + a.area(4, 6));
+        System.out.println("area of circle:" + a.area(2.5));
     }
 }
